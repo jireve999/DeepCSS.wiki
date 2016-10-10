@@ -1,7 +1,9 @@
 stackingLevel
-http://ubuntu.airdream/Magic-Point/DeepCSS/uploads/af413e5776e2c5baa004ba11f999acaa/stackingLevel.png
+
 the background and borders of the element forming the stacking context.(形成堆叠上下文环境的元素的背景与边框)
+
 the child stacking contexts with negative stack levels (most negative first).(拥有负 z-index 的子堆叠上下文元素 （负的越高越堆叠层级越低）)
+
 the in-flow, non-inline-level, non-positioned descendants.(正常流式布局，非 inline-block，无 position 定位（static除外）的子元素)
 the non-positioned floats.(无 position 定位（static除外）的 float 浮动元素)
 the in-flow, inline-level, non-positioned descendants, including inline tables and inline blocks.(正常流式布局， inline-block元素，无 position 定位（static除外）的子元素（包括 display:table 和 display:inline ）)
