@@ -7,7 +7,8 @@
 - the in-flow, inline-level, non-positioned descendants, including inline tables and inline blocks.(正常流式布局， inline-- block元素，无 position 定位（static除外）的子元素（包括 display:table 和 display:inline ）)
 - the child stacking contexts with stack level 0 and the positioned descendants with stack level 0.(拥有 z-index:0 的子堆叠上下文元素)
 - the child stacking contexts with positive stack levels (least positive first).(拥有正 z-index: 的子堆叠上下文元素（正的越低越堆叠层级越低）)
-如何触发一个元素形成 堆叠上下文 ？方法如下，摘自 MDN：
+
+## 如何触发一个元素形成 堆叠上下文 ？方法如下，摘自 MDN：
 
 根元素 (HTML),
 z-index 值不为 "auto"的 绝对/相对定位，
